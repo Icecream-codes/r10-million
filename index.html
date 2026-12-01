@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>R10 Million: The First Year</title>
+  <meta name="description" content="An interactive story game about one year with R10 million. Fictional money, 18+, concept prototype.">
+  <meta name="theme-color" content="#000000">
+  <meta name="robots" content="noindex">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="assets/icons/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="preload" as="image" href="assets/scenes/title.jpg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main id="frame" data-grade="golden" data-mood="golden" data-layout="bottom">
+    <div class="scene" aria-hidden="true">
+      <img id="scene-a" alt="">
+      <img id="scene-b" alt="">
+      <div class="tint"></div>
+      <div class="shade"></div>
+    </div>
+
+    <header class="hud" id="hud" hidden>
+      <div class="hud-left">
+        <div class="hud-row">
+          <button class="menu-btn" id="menu-btn" aria-label="Menu">&#9776;</button>
+          <span class="ep" id="hud-ep">EP 1</span>
+        </div>
+        <span class="pips" id="hud-pips" aria-hidden="true"></span>
+      </div>
+      <div class="balance" id="balance">
+        <span class="bal-label">Balance</span>
+        <span class="bal-value" id="bal-value" aria-live="polite">R10,000,000</span>
+        <span class="bal-sub" id="bal-sub"></span>
+      </div>
+    </header>
+
+    <section id="screen" class="screen" aria-live="polite"></section>
+    <div id="sheet" class="sheet" hidden></div>
+    <div id="toast" class="toast" role="alert" hidden></div>
+    <div id="demo-badge" class="demo-badge" hidden>DEMO</div>
+  </main>
+
+  <noscript><p style="color:#fff;padding:24px">This game needs JavaScript.</p></noscript>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

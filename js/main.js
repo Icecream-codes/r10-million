@@ -388,7 +388,7 @@ screens.bridge = () => {
     <p class="src">National Gambling Board national study (FY2023/24): 65.7% gambling participation.</p>
     <p class="lead">R10 million changes everything. But knowledge changes more.</p>
     <div class="bw-panel">
-      <div class="top"><span class="lbl">Presented by</span><img src="assets/brand/betway-wordmark.png" alt="Betway"></div>
+      <div class="top"><span class="lbl">Concept · presented by</span><img src="assets/brand/betway-wordmark.png" alt="Betway"></div>
       <p>Betway believes in playing responsibly. If you or someone you know needs help, call the National Responsible Gambling Programme on <a href="tel:0800006008">0800 006 008</a>. Free, confidential, 24/7.</p>
       <button class="btn betway" data-act="explore">Explore Betway responsibly (18+)</button>
       <p class="rg">Gambling is not a way to make money. 18+ only. Visiting Betway is optional and separate from this game.</p>

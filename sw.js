@@ -1,6 +1,6 @@
 // Offline support: the demo must not depend on the venue's wifi.
 // Stale-while-revalidate: serve from cache instantly, refresh in the background.
-const CACHE = "r10-v1";
+const CACHE = "r10-v2";
 const CORE = [
   "./", "index.html", "manifest.webmanifest", "css/styles.css",
   "js/main.js", "js/engine.js", "js/format.js", "js/audio.js", "js/analytics.js", "js/share.js",
